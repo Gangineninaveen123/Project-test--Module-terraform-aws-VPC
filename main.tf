@@ -1,6 +1,7 @@
 module "vpc" {
-    source = "../Module-terraform-aws-VPC"
-/* the below details were mentioned in variables, and few below other details too, u ll understand the code no worries......
+    #source = "../Module-terraform-aws-VPC"  # from local we are reffring too
+    source = "git::https://github.com/Gangineninaveen123/Module-terraform-aws-VPC.git?ref=main" #while reffering from the git , we ll give like this
+    /* the below details were mentioned in variables, and few below other details too, u ll understand the code no worries......
      project = "roboshop"
     environment = "dev"
     public_subnet_cidr = ["10.0.1.0/24", "10.0.2.0/24"] */
