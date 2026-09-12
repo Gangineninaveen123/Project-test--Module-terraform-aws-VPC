@@ -1,11 +1,11 @@
 variable "project" {
     type = string
-    default = "roboshop-may25-2026"
+    default = "roboshop-sept12-2026"
 }
 
 variable "environment" {
     type = string
-    default = "dev-may25-2026"
+    default = "dev-sept12-2026"
 }
 
 variable "public_subnet_cidr"{
